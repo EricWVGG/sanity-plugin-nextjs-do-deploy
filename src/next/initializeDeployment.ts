@@ -1,6 +1,6 @@
 import {NextResponse} from 'next/server'
 
-const initializeDeployment = (token?: string, appId?: string) => async () => {
+export const initializeDeployment = (token?: string, appId?: string) => async () => {
   if (!token || !appId) {
     throw new Error('missing required token and appId')
   }
