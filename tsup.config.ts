@@ -2,7 +2,7 @@ import {defineConfig} from 'tsup'
 
 export default defineConfig({
   entry: ['src/next/index.ts', 'src/sanity/index.ts'],
-  format: ['cjs', 'esm'], // Build for commonJS and ESmodules
+  format: ['esm'],
   dts: true, // Generate declaration file (.d.ts)
   splitting: false,
   sourcemap: true,
